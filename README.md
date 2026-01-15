@@ -1,0 +1,6 @@
+- Run `uv sync && cd isolated_package && uv sync` to ensure both .venv directories are set up with Ruff.
+- Open the workspace in VSCode (or derivative). File -> Open Workspace from File... -> `ruff-server-repro.code-workspace`
+- Open `isolated_code.py`. No Ruff warning is shown, no format on save is performed.
+- Open `a_code.py`, a warning for trailing whitespace is shown, format on save is performed.
+- Open `ruff-server-repro.code-workspace` and uncomment the ruff.nativeServer line to use the legacy server
+- `isolated_code.py` now shows Ruff warnings and autoformats
