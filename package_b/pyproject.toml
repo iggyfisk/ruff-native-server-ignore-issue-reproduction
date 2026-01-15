@@ -1,0 +1,7 @@
+[project]
+name = "package-b"
+version = "0.1.0"
+
+[build-system]
+requires = ["uv_build"]
+build-backend = "uv_build"

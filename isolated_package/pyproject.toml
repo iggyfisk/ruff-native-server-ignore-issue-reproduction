@@ -1,0 +1,18 @@
+[project]
+name = "isolated-package"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = ["ruff"]
+
+[build-system]
+requires = ["uv_build"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 140
+extend-exclude = [
+    "unlinted", # Experimental code we don't want to lint
+]
+
+[tool.ruff.lint]
+select = ["ALL"]

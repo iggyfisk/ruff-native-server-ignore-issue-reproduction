@@ -1,0 +1,25 @@
+{
+  "folders": [
+    {
+      "path": ".",
+      "name": "root"
+    },
+    {
+      "path": "isolated_package",
+      "name": "isolated_package"
+    }
+  ],
+  "settings": {
+    "editor.formatOnSave": true,
+    "editor.indentSize": 4,
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+    "[python]": {
+      "editor.defaultFormatter": "charliermarsh.ruff"
+    }
+    // Uncommenting the line below enables Ruff in src/isolated_package/isolated_code.py
+    //"ruff.nativeServer": "off"
+  },
+  "extensions": {
+    "recommendations": ["charliermarsh.ruff"]
+  }
+}

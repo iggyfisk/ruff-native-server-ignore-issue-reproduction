@@ -1,0 +1,24 @@
+[project]
+name = "root"
+version = "0.1.0"
+requires-python = ">=3.12,< 3.13"
+dependencies = ["ruff"]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["package_a", "package_b"]
+
+[tool.uv.sources]
+package-a = { workspace = true }
+package-b = { workspace = true }
+
+[tool.ruff]
+line-length = 88
+extend-exclude = [
+    "isolated_package", # The separate package has its own ruff config
+]
+
+[tool.ruff.lint]
+select = ["E", "W"]
